@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Quiz App</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Animated background -->
+  <div class="background">
+    <div class="circle small"></div>
+    <div class="circle medium"></div>
+    <div class="circle large"></div>
+  </div>
+
+  <!-- Max Score -->
+  <div id="max-score">🏆 Max Score: <span id="maxScoreValue">0</span></div>
+
+  <!-- Subject Selection -->
+  <div id="subject-container" class="subject-container">
+    <h1>Select a Subject</h1>
+    <div class="subjects">
+      <div class="subject-card" data-subject="html">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML">
+        <p>HTML</p>
+      </div>
+      <div class="subject-card" data-subject="css">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="CSS">
+        <p>CSS</p>
+      </div>
+      <div class="subject-card" data-subject="js">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript">
+        <p>JavaScript</p>
+      </div>
+      <div class="subject-card" data-subject="react">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="React">
+        <p>React</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Quiz Section -->
+  <div id="quiz-container" class="quiz-container hidden">
+    <h2 id="quiz-title"></h2>
+    <div class="progress-bar">
+      <div class="progress" id="progress"></div>
+    </div>
+
+    <div id="quiz">
+      <div id="question" class="question"></div>
+      <div class="options" id="options"></div>
+      <button id="nextBtn" class="btn">Next</button>
+    </div>
+
+    <div id="result" class="result"></div>
+  </div>
+
+  <script src="questions.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
